@@ -195,5 +195,8 @@ Production deployment requires:
 <img width="1360" height="609" alt="image" src="https://github.com/user-attachments/assets/ad622a38-9eee-41d9-8574-3c7943b7b503" />
 
 
-A platform focused on privacy, self-awareness, and making women's wellness tracking simple, accessible, and empowering.
+<img width="982" height="537" alt="image" src="https://github.com/user-attachments/assets/63755356-c4bd-41ef-b35b-e4354a3162bd" />
+
+<img width="669" height="512" alt="image" src="https://github.com/user-attachments/assets/d0eec32b-dfc2-4c0d-ad0c-5e47832b04f1" />
+
 
