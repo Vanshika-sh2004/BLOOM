@@ -190,9 +190,10 @@ Production deployment requires:
 
 ---
 
-# 🌱 Vision
+# SNAPSHOTS
 
-**BLOOM — An app for women, created by women.**
+<img width="1360" height="609" alt="image" src="https://github.com/user-attachments/assets/ad622a38-9eee-41d9-8574-3c7943b7b503" />
+
 
 A platform focused on privacy, self-awareness, and making women's wellness tracking simple, accessible, and empowering.
 
