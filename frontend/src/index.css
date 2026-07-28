@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, sans-serif;
+  /* Light blue base for high visibility */
+  background: linear-gradient(160deg, #e3f1fb 0%, #d3e8f7 100%);
+  background-attachment: fixed;
+  /* Chocolate brown text everywhere */
+  color: #3a2213;
+  font-weight: 500;
+}
+
+/* Boost legibility: headings and emphasis are strongly weighted */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+strong,
+b {
+  color: #3a2213;
+  font-weight: 700;
+}
+
+p,
+span,
+li,
+label,
+a,
+button,
+input,
+textarea,
+select {
+  font-weight: 500;
+}
+
+/* Soft themed scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #e0cbb8;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a988;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+}
+
+.text-shadow-soft {
+  text-shadow: 0 2px 12px rgba(139, 90, 60, 0.15);
+}
