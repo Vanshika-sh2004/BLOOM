@@ -82,7 +82,7 @@ The app combines nutrition tracking, hydration monitoring, menstrual health trac
 - Python
 - Flask
 - Flask-SQLAlchemy
-- SQLite
+- MYSQL
 - JWT Authentication
 - Werkzeug Password Hashing
 - Flask-CORS
